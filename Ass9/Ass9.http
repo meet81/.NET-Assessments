@@ -1,0 +1,6 @@
+@Ass9_HostAddress = http://localhost:5085
+
+GET {{Ass9_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

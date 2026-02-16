@@ -1,0 +1,23 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewData["Title"] - Ass5</title>
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+<body>
+    <div class="navbar">
+        <a href="/">Home</a> |
+        <a href="/Student/Index">Students</a>
+    </div>
+    <div class="container">
+        @RenderBody() <!-- This is where views are injected -->
+    </div>
+    <div class="container">
+    @RenderBody()
+</div>
+
+@await Html.PartialAsync("_Footer")
+
+</body>
+</html>

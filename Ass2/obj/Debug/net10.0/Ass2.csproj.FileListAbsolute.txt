@@ -1,0 +1,14 @@
+C:\Users\meet1\OneDrive\Desktop\dotnet\Ass2\obj\Debug\net10.0\Ass2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\meet1\OneDrive\Desktop\dotnet\Ass2\obj\Debug\net10.0\Ass2.AssemblyInfoInputs.cache
+C:\Users\meet1\OneDrive\Desktop\dotnet\Ass2\obj\Debug\net10.0\Ass2.AssemblyInfo.cs
+C:\Users\meet1\OneDrive\Desktop\dotnet\Ass2\obj\Debug\net10.0\Ass2.csproj.CoreCompileInputs.cache
+C:\Users\meet1\OneDrive\Desktop\dotnet\Ass2\bin\Debug\net10.0\Ass2.exe
+C:\Users\meet1\OneDrive\Desktop\dotnet\Ass2\bin\Debug\net10.0\Ass2.deps.json
+C:\Users\meet1\OneDrive\Desktop\dotnet\Ass2\bin\Debug\net10.0\Ass2.runtimeconfig.json
+C:\Users\meet1\OneDrive\Desktop\dotnet\Ass2\bin\Debug\net10.0\Ass2.dll
+C:\Users\meet1\OneDrive\Desktop\dotnet\Ass2\bin\Debug\net10.0\Ass2.pdb
+C:\Users\meet1\OneDrive\Desktop\dotnet\Ass2\obj\Debug\net10.0\Ass2.dll
+C:\Users\meet1\OneDrive\Desktop\dotnet\Ass2\obj\Debug\net10.0\refint\Ass2.dll
+C:\Users\meet1\OneDrive\Desktop\dotnet\Ass2\obj\Debug\net10.0\Ass2.pdb
+C:\Users\meet1\OneDrive\Desktop\dotnet\Ass2\obj\Debug\net10.0\Ass2.genruntimeconfig.cache
+C:\Users\meet1\OneDrive\Desktop\dotnet\Ass2\obj\Debug\net10.0\ref\Ass2.dll
